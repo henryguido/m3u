@@ -1,6 +1,6 @@
 #EXTM3U
 
-#EXTINF:-1,¡OPA! (720p)
+#EXTINF:-1 tvg-logo="https://i.imgur.com/300c1ZH.png",¡OPA! (720p)
 https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/playlist.m3u8
 
 #EXTINF:-1,¡OPA! (Estándar)
