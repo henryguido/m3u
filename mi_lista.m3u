@@ -21,8 +21,8 @@ http://45.5.117.188:8000/play/a02w/index.m3u8
 #EXTINF:-1  group-title="Costa Rica",FUTV
 http://186.33.57.100:8000/play/a179/index.m3u8
 
-#EXTINF:-1  group-title="MOTOR",MotorTrend Fast TV
-https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8
+#EXTINF:-1  group-title="MOTOR",Discovery Turbo Latin America
+http://38.134.250.110:8000/play/a01y/index.m3u8
 
 
 
