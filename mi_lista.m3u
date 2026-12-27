@@ -18,6 +18,12 @@ https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 #EXTINF:-1  group-title="Costa Rica",Canal 11
 http://45.5.117.188:8000/play/a02w/index.m3u8
 
+#EXTINF:-1  group-title="Costa Rica",FUTV
+http://186.33.57.100:8000/play/a179/index.m3u8
+
+
+
+
 
 
 
